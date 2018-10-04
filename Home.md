@@ -5,7 +5,7 @@ A .net core console application which provided an interface to interact with com
 It exposes an application level model to client as a contract instead of exposing domain model.
 
 ## Client:
-A client is a simple program which seeds the API with default resources and registered few customers. 
+A client is a simple program which seeds the API with default resources and register few patients. 
 
 
 
